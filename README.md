@@ -70,7 +70,7 @@ The whole robot body (2 pontoons attached, deck in the middle, waste collection 
  - A timed control system will be designed for the water pump to pump water to the plant tray.
  - A Monitoring Dashboard will be created for viewing sensor data and system information.
 
-The final integration will include testing to verify the accuracy of the program.
+### The final integration will include testing to verify the accuracy of the program.
 
  - First the electronic components, sensors, motors, servos and pumps will be individually tested.
  - Prior to electronics installation, the floating body will undergo a leak test, then a stability test.
