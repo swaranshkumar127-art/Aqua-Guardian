@@ -7,7 +7,7 @@ This robot is designed to be environmentally friendly, collecting waste from wat
 
 ## 🌟 Key Features
 
- - Smart Floating Waste Collection: Aqua Guardian will incorporate a floating robotic structure with a front-mounted servo-operated gate to collect light floating waste from the surface of the water and move it into a waste collection basket.
+ - Smart Floating Waste Collection: Aqua Guardian will incorporate a floating robotic structure with a front mounted servo-operated gate to collect light floating waste from the surface of the water and move it into a waste collection basket.
 
  - Monitoring of vital water parameters will be achieved by integrated pH, TDS and turbidity sensor and ADS1115 module that will give the user information about water quality.
 
@@ -31,7 +31,7 @@ Now that all these mechanical, electronic, sensor and software components are th
 **1. Mechanical Assembly**
 
 The whole robot body (2 pontoons attached, deck in the middle, waste collection basket at the front) is designed and 3D printed.
- - The two pontoons will be attached to the main platform to make a safe floating platform.
+ - The two pontons will be attached to the main platform to make a safe floating platform.
  - Then, I will put together the DC motor and propulsion at the end of the robot and choose an appropriate steering mechanism.
  - Front waste collection gate operation will be made possible with servo motors.
  - The upper part of the robot will be equipped with a fish-food dispenser and a plant growing tray.
@@ -47,7 +47,7 @@ The whole robot body (2 pontoons attached, deck in the middle, waste collection 
  - Use of pH, TDS and turbidity sensors will be used to monitor various water quality parameters.
  - The integration of the analog sensor signals will be done with the help of analog sensor signals.
  - The L298N motor driver will be used to control the motors and the collection gates and fish food dispenser will be controlled by servo motors.
- - A pump will be used for the irrigation and water will be pumped to the tray in which this plant will be growing.
+ - A pump will be used for the irigation and water will be pumped to the tray in which this plant will be growing.
  - Electronic components will be kept in an appropriate waterproof and cover location above the water level.
 
 3. Wiring & Power Management
@@ -63,7 +63,7 @@ The whole robot body (2 pontoons attached, deck in the middle, waste collection 
 
 **4. Software and Programming**
 
- - Using Raspberry Pi Imager, Raspberry Pi 4 will be installed with Raspberry Pi OS.
+ - Using Raspberry Pi Imager,Raspberry Pi 4 will be installed with Raspberry Pi OS.
  - The camera will be programmed via Picamera2/libcamera and image processing and waste detection will be done by OpenCV.
  - The reading of the pH, TDS and turbidity sensors will be read and analysed using python scripts.
  - Programs for motor or servo controls will be used to program the robot to move the robot and waste collection gates and fish-food dispenser.
