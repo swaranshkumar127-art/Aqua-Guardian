@@ -60,6 +60,7 @@ The whole robot body (2 pontoons attached, deck in the middle, waste collection 
  - Batteries and power wiring will be checked by an experienced electronics mentor prior to testing.
 
 <img width="855" height="561" alt="image" src="https://github.com/user-attachments/assets/469c3518-66dc-4c62-bd11-b00fbd73a339" />
+<img width="1129" height="780" alt="image" src="https://github.com/user-attachments/assets/f73aa17a-d6f3-4d4c-9f1e-2d6fbaaf947f" />
 
 **4. Software and Programming**
 
