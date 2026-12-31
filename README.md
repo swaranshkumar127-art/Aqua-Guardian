@@ -1,11 +1,11 @@
 # AQUA-BOT
 
-This robot is designed to be environmentally friendly, collecting waste from water and monitoring water quality while cultivating plants that can be used for natural fish feed, thereby improving the cleanliness and sustainability of the aquatic environment.
+This robot is designd to be environmentally friendly, collecting waste from water and monitoring water quality while cultivating plants that canbe used for natural fish feed, thereby improving the cleanliness and sustainability of the aquatic environment.
 
 <img width="688" height="920" alt="WhatsApp Image 2026-12-08 at 08 36 17" src="https://github.com/user-attachments/assets/10321cb0-bec3-4342-b1b0-3c40feb32a19" />
 
 
-## 🌟 Key Features
+## key Features
 
  - Smart Floating Waste Collection: Aqua Guardian will incorporate a floating robotic structure with a front mounted servo-operated gate to collect light floating waste from the surface of the water and move it into a waste collection basket.
 
@@ -24,21 +24,17 @@ This robot is designed to be environmentally friendly, collecting waste from wat
  - System flexibility and expandability will be taken into account, with multiple independent units for cleaning, monitoring, plant growth, and fish feeding that could be improved upon and expanded in the future.
 
 
-## 🛠️ Assembly Instructions
+## Assembly Instructions
 
 Now that all these mechanical, electronic, sensor and software components are there, I will start working on Aqua Guardian – mechanical assembly, electronic and sensor systems, and software systems.
 
 **1. Mechanical Assembly**
 
-The whole robot body (2 pontoons attached, deck in the middle, waste collection basket at the front) is designed and 3D printed.
+The whole robot body (2 pontoons attached, deck in the middle, waste collectionbasket at the front) is designed and 3D printed.
  - The two pontons will be attached to the main platform to make a safe floating platform.
  - Then, I will put together the DC motor and propulsion at the end of the robot and choose an appropriate steering mechanism.
  - Front waste collection gate operation will be made possible with servo motors.
  - The upper part of the robot will be equipped with a fish-food dispenser and a plant growing tray.
-
-<img width="331" height="286" alt="WhatsApp Image 2026-12-08 at 08 56 35" src="https://github.com/user-attachments/assets/dd1576d1-dd7b-4254-b6a7-8d6424e1b9b2" />
-
-<img width="487" height="382" alt="WhatsApp Image 2026-12-08 at 08 57 26" src="https://github.com/user-attachments/assets/2e52fa2e-662d-4750-81ed-2aebbda6ac0f" />
 
 **2. Electronics Integration**
 
@@ -65,7 +61,7 @@ The whole robot body (2 pontoons attached, deck in the middle, waste collection 
 **4. Software and Programming**
 
  - Using Raspberry Pi Imager,Raspberry Pi 4 will be installed with Raspberry Pi OS.
- - The camera will be programmed via Picamera2/libcamera and image processing and waste detection will be done by OpenCV.
+ - The camera will be progammed via Picamera2/libcamera and image processing and waste detection will be done by OpenCV.
  - The reading of the pH, TDS and turbidity sensors will be read and analysed using python scripts.
  - Programs for motor or servo controls will be used to program the robot to move the robot and waste collection gates and fish-food dispenser.
  - A timed control system will be designed for the water pump to pump water to the plant tray.
@@ -75,17 +71,17 @@ The whole robot body (2 pontoons attached, deck in the middle, waste collection 
 
  - First the electronic components, sensors, motors, servos and pumps will be individually tested.
  - Prior to electronics installation, the floating body will undergo a leak test, then a stability test.
- - Reference solutions will be used to calibrate the water quality sensors.
+ - Reference solutions will be used to calibrate thewater quality sensors.
  - The waste collection mechanism and fish-food dispenser will be separately tested.
  - Last but not least, all subsystems will be integrated and tested in a controlled environment to evaluate Aqua Guardian overall performance.
 
-The ultimate goal is to develop a smart floating robotic system that will involve cleaning water surface, monitoring water quality, and natural fish feeding by the use of plants to achieve cleaner and healthier water bodies.
+The ultimate goal is to evelop a smart floating robotic system that will involve cleaning water surface, monitoring water quality, and natural fish feeding by the use of plants to achieve cleaner and healthier water bodies.
 
 
 ## 🛒 BOM
 | Store | SKU | Product | Quantity | Unit Price (INR) | Subtotal (INR) | Buy Link |
 |---|---|---|---|---|---|---|
-| Robu.in | 471149 | Raspberry Pi 4 Model B with 4GB RAM | 1 | 11519.0 | 11519.0 | [Link](https://robu.in/?s=471149&post_type=product) |
+| Robu.in | 471149 | Raspberry Pi 4Model B with 4GB RAM | 1 | 11519.0 | 11519.0 | [Link](https://robu.in/?s=471149&post_type=product) |
 | Robu.in | 1441079 | Raspberry Pi Camera Module 3 | 1 | 3299.0 | 3299.0 | [Link](https://robu.in/?s=1441079&post_type=product) |
 | Robu.in | R271421 | SanDisk Ultra GO 64GB Micro SD Card 140MB/s R, Class 10 Memory Card | 1 | 1899.0 | 1899.0 | [Link](https://robu.in/?s=R271421&post_type=product) |
 | Robu.in | 328377 | Electrode Probe for Liquid pH Value Detection Sensor Module | 2 | 819.0 | 1638.0 | [Link](https://robu.in/?s=328377&post_type=product) |
@@ -102,7 +98,7 @@ The ultimate goal is to develop a smart floating robotic system that will involv
 | Robu.in | 975683 | 24V/12V to 5V 5A Power Module DC-DC XY-3606 Power Converter | 1 | 139.0 | 139.0 | [Link](https://robu.in/?s=975683&post_type=product) |
 | Robu.in | 815884 | Universal Glue Gun SD-A601 20W with Switch | 1 | 499.0 | 499.0 | [Link](https://robu.in/?s=815884&post_type=product) |
 | Robu.in | 6005 | All Purpose Hot Melt Glue Sticks for Glue Gun - 5pcs | 1 | 79.0 | 79.0 | [Link](https://robu.in/?s=6005&post_type=product) |
-| Robu.in | 815847 | Male to Male Jumper Wires 40 Pin 40cm | 1 | 129.0 | 129.0 | [Link](https://robu.in/?s=815847&post_type=product) |
+| Robu.in | 815847 | Male to Male Jumper Wires 4 Pin 40cm | 1 | 129.0 | 129.0 | [Link](https://robu.in/?s=815847&post_type=product) |
 | Robu.in | 815846 | Male to Female Jumper Wires 40 Pin 40cm | 1 | 99.0 | 99.0 | [Link](https://robu.in/?s=815846&post_type=product) |
 | Robu.in | R229090 | Pro-Range 28AWG Extra Soft Tinned Stranded Silicone Wire Kit - 5 Colors x 5m | 1 | 499.0 | 499.0 | [Link](https://robu.in/?s=R229090&post_type=product) |
 | Robu.in | 1808824 | TAPARIA Screw Driver Set with Bulb - 840 | 1 | 339.0 | 339.0 | [Link](https://robu.in/?s=1808824&post_type=product) |
